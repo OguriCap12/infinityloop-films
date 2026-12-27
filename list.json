@@ -2,7 +2,7 @@
  {
   "id": "lasttrain",
   "title": "My Dead Grandma Stepped Off A Train",
-  "rev": 1,
+  "rev": 2,
   "seconds": 36,
   "about": "Grandpa waited forty years on a platform with two tickets. Last night she came for him.",
   "kind": "emotional",
@@ -11,7 +11,7 @@
   "twist": "grandpa had already died on the bench, and the second ticket is hers, dated sixty years away",
   "vote": "read it / burn it",
   "files": {
-   "films/lasttrain/film.js": "33b377409850eb2cc0b028b2323856d02b2f37cf",
+   "films/lasttrain/film.js": "ee6fe26ddf6b5b93df286fcb500a5f2fa9160f30",
    "films/lasttrain/timeline.js": "4ec563609281446c39d9b363cb425a5752675099",
    "films/lasttrain/sound.json": "d21934022f4464271aa1730382a2e3b1cd5af163",
    "films/lasttrain/poster.jpg": "8217cb9c67203c0a1564664688068331233a9344",
