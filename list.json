@@ -1,5 +1,28 @@
 [
  {
+  "id": "blink",
+  "title": "Blink In My Photo And You Die",
+  "rev": 2,
+  "seconds": 38,
+  "about": "Close your eyes in one of her photos, and you are gone the next day. Tonight only hers were open.",
+  "kind": "scary",
+  "who": "teenage girl, her family in a photo",
+  "place": "dark kitchen, classroom",
+  "twist": "all four of them are in the photo, so something else took it",
+  "vote": "",
+  "files": {
+   "films/blink/film.js": "9cbc6df13192a5b99deadabfe0c2f928d45ef955",
+   "films/blink/timeline.js": "d637461932989894d7b329d02f659d265bf7f0fa",
+   "films/blink/sound.json": "e909366a7da63b24f235e2c3789c3e8de66b5613",
+   "films/blink/poster.jpg": "3405b29a7849604b20f115ed275cdb27b125f7e1",
+   "cast/Female_Adult_08.glb": "40037cee7e4842b089ea46468447e532b33b3612",
+   "cast/Male_Adult_05.glb": "6ef6ea2b675df4e35ea0fcc7a1f260c36ef72bd4",
+   "cast/Female_Adult_09.glb": "2fd8433a22cc609fed9243c6c0982cf99aecd792",
+   "plates/hall.jpg": "e6e2062d72297fbfb30dd84d8ec8720c0f2b68d5",
+   "plates/hall.hdr": "c319c2d333eb6bc434b8489bef13977ea9cfcaf9"
+  }
+ },
+ {
   "id": "lasttrain",
   "title": "My Dead Grandma Stepped Off A Train",
   "rev": 2,
