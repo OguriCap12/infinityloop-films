@@ -2,7 +2,7 @@
  {
   "id": "blink",
   "title": "Blink In My Photo And You Die",
-  "rev": 2,
+  "rev": 3,
   "seconds": 38,
   "about": "Close your eyes in one of her photos, and you are gone the next day. Tonight only hers were open.",
   "kind": "scary",
@@ -11,7 +11,7 @@
   "twist": "all four of them are in the photo, so something else took it",
   "vote": "",
   "files": {
-   "films/blink/film.js": "9cbc6df13192a5b99deadabfe0c2f928d45ef955",
+   "films/blink/film.js": "746c17b5840c76a5ee8122a752dd30a205f6ced8",
    "films/blink/timeline.js": "d637461932989894d7b329d02f659d265bf7f0fa",
    "films/blink/sound.json": "e909366a7da63b24f235e2c3789c3e8de66b5613",
    "films/blink/poster.jpg": "3405b29a7849604b20f115ed275cdb27b125f7e1",
