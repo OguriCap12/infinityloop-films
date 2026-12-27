@@ -1,1 +1,26 @@
-[]
+[
+ {
+  "id": "lasttrain",
+  "title": "My Dead Grandma Stepped Off A Train",
+  "rev": 1,
+  "seconds": 36,
+  "about": "Grandpa waited forty years on a platform with two tickets. Last night she came for him.",
+  "kind": "emotional",
+  "who": "granddaughter, grandpa and young grandma",
+  "place": "night railway platform",
+  "twist": "grandpa had already died on the bench, and the second ticket is hers, dated sixty years away",
+  "vote": "read it / burn it",
+  "files": {
+   "films/lasttrain/film.js": "33b377409850eb2cc0b028b2323856d02b2f37cf",
+   "films/lasttrain/timeline.js": "4ec563609281446c39d9b363cb425a5752675099",
+   "films/lasttrain/sound.json": "d21934022f4464271aa1730382a2e3b1cd5af163",
+   "films/lasttrain/poster.jpg": "8217cb9c67203c0a1564664688068331233a9344",
+   "cast/Male_Adult_03.glb": "067756a6fba224c4041d65730fe9dceadd6c32df",
+   "cast/Male_Adult_03_rest.glb": "067756a6fba224c4041d65730fe9dceadd6c32df",
+   "cast/Female_Adult_15.glb": "7ebf6274472bdc22f96112cbc8eab302100a3c8a",
+   "cast/Female_Adult_14.glb": "1600182728e08e25943acf54e7b14e4a26534eea",
+   "plates/nightstation.jpg": "0fd14fba582ea74d2ec76843cf62947e9a3803e7",
+   "plates/nightstation.hdr": "883da165a23d1dc079d9e6b453e61011bf66b397"
+  }
+ }
+]
